@@ -1,0 +1,7 @@
+portscan
+bin/
+*.test
+*.out
+.idea/
+.vscode/
+.DS_Store
